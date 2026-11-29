@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashutosh Hospital | ISO 9001:2015 & NABH Certified — Berhampur, Odisha</title>
+  <style>
+    /* =========================================
+       CHOCOLATE BROWN & ICE BLUE THEME (+ DARK MODE)
+       ========================================= */
+    :root {
+      --choco-dark: #2C1B18;
+      --choco-main: #3E2723;
+      --choco-mid: #5D4037;
+      --ice-bg: #F0F8FF;
+      --ice-surface: #E1F5FE;
+      --ice-accent: #4FC3F7;
+      --ice-bright: #81D4FA;
+      --ice-border: #B3E5FC;
+      --card-bg: #FFFFFF;
+      --section-alt: #FFFFFF;
+      --text-main: #2C1B18;
+      --text-muted: #5D4037;
+      --wa-green: #25D366;
+      --wa-dark: #128C7E;
+      --shadow: 0 8px 24px rgba(44, 27, 24, 0.08);
+    }
+
+    [data-theme="dark"] {
+      --ice-bg: #16100E;
+      --ice-surface: #221815;
+      --ice-border: #3E2C27;
+      --card-bg: #261B18;
+      --section-alt: #1C1412;
+      --text-main: #F0F8FF;
+      --text-muted: #B3E5FC;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+      background-color: var(--ice-bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      transition: background-color 0.25s, color 0.25s;
+    }
+
+    /* =========================================
+       TOP CERTIFICATION & EMERGENCY BAR
+       ========================================= */
+    .top-bar {
+      background-color: var(--choco-dark);
+      color: #E1F5FE;
+      font-size: 0.83rem;
+      padding: 0.45rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .top-bar a {
+      color: var(--ice-bright);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    header {
+      background-color: var(--card-bg);
+      border-bottom: 3px solid var(--ice-accent);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0.65rem 4%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .logo-slot {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background-color: #FFFFFF;
+      border: 2.5px solid var(--choco-main);
+      box-shadow: 0 0 0 2px var(--ice-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .logo-slot svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .brand-text h1 {
+      font-size: 1.2rem;
+      line-height: 1.15;
+      color: var(--text-main);
+    }
+
+    .brand-text span {
+      font-size: 0.73rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 1.05rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--ice-accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .wa-nav-btn {
+      background-color: var(--wa-green);
+      color: #FFFFFF !important;
+      padding: 0.48rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      box-shadow: 0 2px 8px rgba(37, 211, 102, 0.35);
+      transition: background 0.2s, transform 0.15s;
+      white-space: nowrap;
+    }
+
+    .wa-nav-btn:hover {
+      background-color: var(--wa-dark);
+      transform: translateY(-1px);
+    }
+
+    .theme-toggle {
+      background: var(--ice-surface);
+      color: var(--text-main);
+      border: 1.5px solid var(--ice-border);
+      border-radius: 8px;
+      padding: 0.42rem 0.65rem;
+      cursor: pointer;
+      font-size: 1rem;
+      line-height: 1;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 2px solid var(--text-main);
+      color: var(--text-main);
+      font-size: 1.25rem;
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* =========================================
+       HERO SECTION
+       ========================================= */
+    .hero {
+      background: linear-gradient(135deg, var(--choco-dark) 0%, var(--choco-main) 68%, #4E342E 100%);
+      color: #FFFFFF;
+      padding: 4rem 5% 3.6rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 2.2rem;
+      align-items: center;
+    }
+
+    .cert-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(129, 212, 250, 0.18);
+      color: var(--ice-bright);
+      border: 1px solid rgba(129, 212, 250, 0.45);
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .hero h2 {
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      line-height: 1.15;
+      margin-bottom: 0.8rem;
+      color: #FFFFFF;
+    }
+
+    .hero h2 span {
+      color: var(--ice-bright);
+    }
+
+    .hero-sub {
+      color: #E0F7FA;
+      font-size: 1.02rem;
+      margin-bottom: 1.35rem;
+      max-width: 600px;
+    }
+
+    .hero-opd-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid var(--ice-accent);
+      padding: 0.55rem 1rem;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+      font-size: 0.93rem;
+      color: #FFFFFF;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn-call {
+      background-color: var(--ice-accent);
+      color: var(--choco-dark);
+      padding: 0.8rem 1.4rem;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn-call:hover {
+      background-color: var(--ice-bright);
+      transform: translateY(-2px);
+    }
+
+    .btn-wa {
+      background-color: var(--wa-green);
+      color: #FFFFFF;
+      padding: 0.8rem 1.4rem;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn-wa:hover {
+      background-color: var(--wa-dark);
+      transform: translateY(-2px);
+    }
+
+    .hero-card {
+      background-color: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(129, 212, 250, 0.35);
+      border-radius: 16px;
+      padding: 1.65rem;
+    }
+
+    .hero-card h3 {
+      color: var(--ice-bright);
+      font-size: 1.12rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      padding-bottom: 0.55rem;
+    }
+
+    .quick-info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      font-size: 0.92rem;
+    }
+
+    .quick-info-list li strong {
+      color: var(--ice-bright);
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* =========================================
+       SHARED SECTION & CARD STYLES
+       ========================================= */
+    section {
+      padding: 4rem 5%;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .section-header .eyebrow {
+      color: #0288D1;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--text-main);
+      margin: 0.3rem 0 0.55rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--ice-border);
+      border-top: 4px solid var(--choco-main);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s, border-top-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-top-color: var(--ice-accent);
+    }
+
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      background-color: var(--ice-surface);
+      color: var(--choco-main);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.45rem;
+      margin-bottom: 0.9rem;
+      border: 1px solid var(--ice-border);
+    }
+
+    .card h3 {
+      color: var(--text-main);
+      margin-bottom: 0.45rem;
+      font-size: 1.12rem;
+    }
+
+    .card p, .card li {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    /* =========================================
+       OPD TIMING CARDS
+       ========================================= */
+    .timing-card {
+      text-align: center;
+      border-top: 4px solid var(--ice-accent);
+    }
+
+    .timing-time {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #0288D1;
+      margin: 0.4rem 0;
+    }
+
+    /* =========================================
+       LEADERSHIP & DOCTOR (ROUND ICONS)
+       ========================================= */
+    .leadership-section {
+      background-color: var(--section-alt);
+      border-top: 1px solid var(--ice-border);
+      border-bottom: 1px solid var(--ice-border);
+    }
+
+    .leadership-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 1.8rem;
+      align-items: stretch;
+    }
+
+    .person-card {
+      background-color: var(--ice-bg);
+      border: 2px solid var(--ice-border);
+      border-radius: 18px;
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.8rem;
+      box-shadow: var(--shadow);
+    }
+
+    .round-portrait {
+      width: 145px;
+      height: 145px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--choco-main), var(--choco-mid));
+      border: 4px solid var(--ice-accent);
+      box-shadow: 0 0 0 3px var(--choco-dark);
+      overflow: hidden;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      font-size: 2.5rem;
+    }
+
+    .round-portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .doc-badge {
+      display: inline-block;
+      background-color: var(--choco-main);
+      color: #E1F5FE;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.45rem;
+    }
+
+    .person-info h3 {
+      font-size: 1.45rem;
+      color: var(--text-main);
+      margin-bottom: 0.2rem;
+    }
+
+    .person-info .qual {
+      color: #0288D1;
+      font-weight: 700;
+      font-size: 0.96rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .person-info p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 0.9rem;
+    }
+
+    /* =========================================
+       SERVICES & ROOM DETAILS
+       ========================================= */
+    .sub-dept-list {
+      margin-top: 0.6rem;
+      padding-left: 1.1rem;
+      font-size: 0.88rem;
+    }
+
+    .room-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--ice-border);
+    }
+
+    .room-table th {
+      background-color: var(--choco-main);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 0.85rem 1.1rem;
+      font-size: 0.92rem;
+    }
+
+    .room-table td {
+      padding: 0.75rem 1.1rem;
+      border-bottom: 1px solid var(--ice-border);
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    .room-table tr:nth-child(even) td {
+      background-color: var(--ice-bg);
+    }
+
+    .amenity-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .amenity-list li {
+      background-color: var(--card-bg);
+      border: 1px solid var(--ice-border);
+      border-left: 4px solid var(--ice-accent);
+      padding: 0.7rem 1rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    /* =========================================
+       EMPANELLED INSURANCE & TPA GRID
+       ========================================= */
+    .tpa-section {
+      background-color: var(--section-alt);
+      border-top: 1px solid var(--ice-border);
+    }
+
+    .tpa-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .tpa-pill {
+      background-color: var(--ice-bg);
+      border: 1px solid var(--ice-border);
+      border-radius: 8px;
+      padding: 0.65rem 0.9rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    /* =========================================
+       GALLERY (13 REAL HOSPITAL PHOTOS)
+       ========================================= */
+    .gallery-section {
+      background-color: var(--ice-surface);
+      border-top: 1px solid var(--ice-border);
+      border-bottom: 1px solid var(--ice-border);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .gallery-item {
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--ice-border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gallery-thumb {
+      position: relative;
+      width: 100%;
+      height: 200px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #D7CCC8, #B3E5FC);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gallery-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover .gallery-thumb img {
+      transform: scale(1.04);
+    }
+
+    .gallery-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background-color: var(--choco-dark);
+      color: #E1F5FE;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.24rem 0.65rem;
+      border-radius: 6px;
+      border: 1px solid var(--ice-accent);
+      z-index: 2;
+    }
+
+    .gallery-caption {
+      padding: 0.95rem 1.1rem;
+    }
+
+    .gallery-caption h4 {
+      color: var(--text-main);
+      font-size: 0.98rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .gallery-caption p {
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    /* =========================================
+       PATIENT FEEDBACK
+       ========================================= */
+    .review-stars {
+      color: #F59E0B;
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .reviewer-name {
+      margin-top: 0.85rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .feedback-box {
+      max-width: 680px;
+      margin: 2.5rem auto 0;
+      background-color: var(--card-bg);
+      padding: 1.8rem;
+      border-radius: 14px;
+      border: 1px solid var(--ice-border);
+      box-shadow: var(--shadow);
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+      color: var(--text-main);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      border: 1.5px solid var(--ice-border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background-color: var(--ice-bg);
+      color: var(--text-main);
+    }
+
+    .btn-submit {
+      background-color: var(--choco-main);
+      color: #FFFFFF;
+      border: 1.5px solid var(--ice-accent);
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      width: 100%;
+      font-size: 0.96rem;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--choco-dark);
+    }
+
+    /* =========================================
+       CONTACT, STAFF CONTACTS & ROUTE MAP
+       ========================================= */
+    .contact-section {
+      background-color: var(--section-alt);
+      border-top: 1px solid var(--ice-border);
+    }
+
+    .split-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .contact-card {
+      background-color: var(--choco-main);
+      color: #FFFFFF;
+      padding: 2rem;
+      border-radius: 14px;
+      border: 2px solid var(--ice-accent);
+    }
+
+    .contact-card h3 {
+      color: var(--ice-bright);
+      font-size: 1.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-detail {
+      margin-bottom: 1rem;
+    }
+
+    .contact-detail strong {
+      display: block;
+      color: var(--ice-bright);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .contact-detail a,
+    .contact-detail p {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .map-card {
+      background-color: var(--card-bg);
+      border: 1.5px solid var(--ice-border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.5rem;
+    }
+
+    .map-card iframe {
+      width: 100%;
+      height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    .map-footer {
+      padding: 0.9rem 1.2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      background-color: var(--ice-surface);
+    }
+
+    /* =========================================
+       FLOATING WHATSAPP BUTTON & FOOTER
+       ========================================= */
+    .wa-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background-color: var(--wa-green);
+      color: #FFFFFF;
+      padding: 0.85rem 1.2rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      z-index: 1500;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .wa-float:hover {
+      background-color: var(--wa-dark);
+      transform: scale(1.04);
+    }
+
+    footer {
+      background-color: var(--choco-dark);
+      color: #E1F5FE;
+      padding: 2.2rem 5% 1.5rem;
+      border-top: 4px solid var(--ice-accent);
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1.2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 1rem auto 0;
+      text-align: center;
+      font-size: 0.83rem;
+      color: #B0BEC5;
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner,
+      .leadership-grid,
+      .split-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .person-card {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 1rem;
+        border-top: 1px solid var(--ice-border);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .navbar {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP CERTIFICATION & HELPLINE BAR -->
+  <div class="top-bar">
+    <span>ISO 9001:2015 Certified | NABH Entry Level Certified | Est. February 2008</span>
+    <span>Call / WhatsApp: <a href="tel:+919437263040">+91 94372 63040</a> / <a href="tel:+919861015151">+91 98610 15151</a></span>
+  </div>
+
+  <!-- STICKY NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="brand">
+        <div class="logo-slot" title="Ashutosh Hospital Emblem">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ashutosh Hospital Logo">
+            <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#8B1A1A" stroke-width="4"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#4FC3F7" stroke-width="1.5"/>
+            <rect x="57.5" y="22" width="5" height="76" rx="2.5" fill="#8B1A1A"/>
+            <circle cx="60" cy="20" r="5.5" fill="#8B1A1A"/>
+            <path d="M58 34 C42 24, 22 25, 16 33 C25 36, 36 37, 45 41 C34 40, 24 41, 20 46 C31 47, 44 46, 58 43 Z" fill="#8B1A1A"/>
+            <path d="M62 34 C78 24, 98 25, 104 33 C95 36, 84 37, 75 41 C86 40, 96 41, 100 46 C89 47, 76 46, 62 43 Z" fill="#8B1A1A"/>
+            <path d="M58 45 C42 47, 42 57, 60 59 C76 61, 76 70, 60 72 C46 74, 46 82, 60 84 C70 85, 70 91, 60 93" fill="none" stroke="#A52A2A" stroke-width="4" stroke-linecap="round"/>
+            <path d="M62 45 C78 47, 78 57, 60 59 C44 61, 44 70, 60 72 C74 74, 74 82, 60 84 C50 85, 50 91, 60 93" fill="none" stroke="#8B1A1A" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Ashutosh Hospital</h1>
+          <span>ଆଶୁତୋଷ ହସ୍‌ପିଟାଲ୍ • Berhampur, Odisha</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">OPD Timings</a></li>
+        <li><a href="#doctor">Doctors &amp; Leadership</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#rooms">Rooms &amp; Facilities</a></li>
+        <li><a href="#insurance">Insurance / TPA</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/919437263040?text=Hello%20Ashutosh%20Hospital%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="wa-nav-btn">
+          💬 WhatsApp
+        </a>
+        <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div>
+        <div class="cert-badges">
+          <span class="badge">🏅 ISO 9001:2015 Certified Hospital</span>
+          <span class="badge">🏥 NABH Entry Level Certified</span>
+          <span class="badge">📅 Est. February 2008</span>
+        </div>
+
+        <h2>Ashutosh Hospital <span>Berhampur, Odisha</span></h2>
+        <p class="hero-sub">
+          A trusted <strong>15-bedded Multi-Specialty Hospital</strong> with well-equipped Major &amp; Minor Operation Theatres, Labour Room, and cashless Insurance / TPA facilities—in front of Axis Bank, Near De Paul School, Engineering School Road, Berhampur.
+        </p>
+
+        <div class="hero-opd-pill">
+          🕒 <strong>OPD Timings:</strong> 10:00 AM – 1:00 PM &nbsp;|&nbsp; 6:00 PM – 9:00 PM
+        </div>
+
+        <div class="hero-actions">
+          <a href="tel:+919437263040" class="btn-call">📞 Call: 9437263040</a>
+          <a href="https://wa.me/919437263040?text=Hello%20Ashutosh%20Hospital%2C%20I%20want%20to%20book%20an%20OPD%20appointment." target="_blank" rel="noopener" class="btn-wa">💬 Book on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Hospital Quick Profile</h3>
+        <ul class="quick-info-list">
+          <li>
+            <strong>Chief Consultant</strong>
+            Dr. Jayanta Kumar Mishra, MD (O&amp;G) — Regd. No. 10464
+          </li>
+          <li>
+            <strong>Proprietor</strong>
+            Mrs. Nagamani Prusty
+          </li>
+          <li>
+            <strong>Location</strong>
+            Engineering School Road, In front of Axis Bank, Near De Paul School, Berhampur – 760010
+          </li>
+          <li>
+            <strong>Helpline &amp; Email</strong>
+            9437263040 / 9861015151 | ashutoshhospitalberhampur@gmail.com
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT & 3 OPD TIMING CARDS -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Since February 2008</span>
+        <h2>About &amp; Hospital Timings</h2>
+        <p>15-bedded ISO 9001:2015 &amp; NABH Entry Level certified healthcare facility registered under the Govt. of Odisha, Health &amp; FW Dept. (Regd. No. GAN/1001/2008).</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card timing-card">
+          <div class="card-icon" style="margin: 0 auto 0.9rem;">🌅</div>
+          <h3>Morning OPD</h3>
+          <div class="timing-time">10:00 AM – 1:00 PM</div>
+          <p>Daily specialist consultations, antenatal checkups, and diagnostic evaluations.</p>
+        </div>
+
+        <div class="card timing-card">
+          <div class="card-icon" style="margin: 0 auto 0.9rem;">🌆</div>
+          <h3>Evening OPD</h3>
+          <div class="timing-time">6:00 PM – 9:00 PM</div>
+          <p>Evening specialist OPD consultations, follow-up visits, and surgical planning.</p>
+        </div>
+
+        <div class="card timing-card">
+          <div class="card-icon" style="margin: 0 auto 0.9rem;">🚑</div>
+          <h3>24×7 Emergency &amp; Pharmacy</h3>
+          <div class="timing-time">Open 24 Hours</div>
+          <p>Round-the-clock admissions, maternity care, and in-house day &amp; night medicine store.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTOR & PROPRIETOR LEADERSHIP (ROUND ICONS) -->
+  <section class="leadership-section" id="doctor">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Leadership &amp; Clinical Care</span>
+        <h2>Our Specialist &amp; Management</h2>
+      </div>
+
+      <div class="leadership-grid">
+        <!-- Chief Doctor Card -->
+        <div class="person-card">
+          <div class="round-portrait">
+            <img src="doctor-jayanta.jpg" alt="Dr. Jayanta Kumar Mishra, MD (O&G)" onerror="this.style.display='none'; this.parentElement.textContent='👨‍⚕️';" />
+          </div>
+          <div class="person-info">
+            <span class="doc-badge">Chief Consultant • Regd. No. 10464</span>
+            <h3>Dr. Jayanta Kumar Mishra</h3>
+            <div class="qual">MD (O&amp;G) — Obstetrician &amp; Gynaecologist<br>M.K.C.G. Medical College, Berhampur</div>
+            <p>
+              Also serves as Admission, Administrative &amp; Public Relations Head at Ashutosh Hospital. Available for daily OPD consultations and surgical/maternity care.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+              <span style="background: var(--card-bg); border: 1px solid var(--ice-border); padding: 0.4rem 0.8rem; border-radius: 8px; font-size: 0.85rem; font-weight: 600;">
+                🕒 OPD: 10AM–1PM | 6PM–9PM
+              </span>
+              <a href="https://wa.me/919437263040?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Jayanta%20Kumar%20Mishra." target="_blank" rel="noopener" class="wa-nav-btn">
+                💬 Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proprietor Card -->
+        <div class="person-card" style="flex-direction: column; text-align: center; justify-content: center;">
+          <div class="round-portrait" style="width: 125px; height: 125px;">
+            <img src="proprietor-nagamani.jpg" alt="Mrs. Nagamani Prusty — Proprietor" onerror="this.style.display='none'; this.parentElement.textContent='👩🏽‍💼';" />
+          </div>
+          <div class="person-info">
+            <span class="doc-badge">Proprietor</span>
+            <h3 style="font-size: 1.3rem;">Mrs. Nagamani Prusty</h3>
+            <div class="qual" style="font-size: 0.88rem;">M/S Ashutosh Hospital</div>
+            <p style="margin-bottom: 0; font-size: 0.88rem;">
+              Dedicated to maintaining high standards of patient safety, cleanliness, and ethical healthcare in Berhampur since February 2008.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES: 4 CORE DEPARTMENTS + SPECIALTY OPDs -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Clinical Departments</span>
+        <h2>Our Medical &amp; Surgical Services</h2>
+        <p>Core inpatient &amp; outpatient departments along with super-specialty OPD consultations.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-icon">🏥</div>
+          <h3>1. General Surgery (OPD &amp; IPD)</h3>
+          <p>Comprehensive surgical care backed by our Major &amp; Minor Operation Theatres:</p>
+          <ul class="sub-dept-list">
+            <li>Laparoscopy Surgery (OPD &amp; IPD)</li>
+            <li>G.I. Surgery (OPD &amp; IPD)</li>
+            <li>Urology Surgery (OPD &amp; IPD)</li>
+            <li>Plastic Surgery (OPD)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🦴</div>
+          <h3>2. Orthopaedics (OPD &amp; IPD)</h3>
+          <p>Fracture management, bone and joint care, trauma stabilization, arthritis management, and post-surgical recovery.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🤰</div>
+          <h3>3. Obstetrics &amp; Gynaecology (OPD &amp; IPD)</h3>
+          <p>Complete maternity care, antenatal checkups, Labour Room deliveries, and women’s healthcare led by Dr. Jayanta Kumar Mishra, MD (O&amp;G).</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🩺</div>
+          <h3>4. General Medicine (OPD &amp; IPD)</h3>
+          <p>Outpatient and inpatient care for acute and chronic medical conditions, fever clinics, diabetes, and hypertension.</p>
+        </div>
+      </div>
+
+      <!-- Additional Super-Specialty OPDs -->
+      <div class="card" style="margin-top: 1.5rem; border-top-color: var(--ice-accent);">
+        <h3 style="margin-bottom: 0.7rem;">Additional Visiting Specialty OPDs Available</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+          <span class="tpa-pill">👁️ Ophthalmology OPD</span>
+          <span class="tpa-pill">🧴 Skin &amp; VD OPD</span>
+          <span class="tpa-pill">❤️ Cardiology OPD</span>
+          <span class="tpa-pill">🫘 Nephrology OPD</span>
+          <span class="tpa-pill">🔬 Gastroenterology OPD</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOM DETAILS & OTHER HOSPITAL FACILITIES -->
+  <section id="rooms" style="background-color: var(--section-alt); border-top: 1px solid var(--ice-border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">15-Bedded Infrastructure</span>
+        <h2>Room Details &amp; Hospital Amenities</h2>
+        <p>Well-maintained inpatient rooms, surgical suites, and 24-hour support amenities.</p>
+      </div>
+
+      <div class="split-layout">
+        <!-- Room Breakdown Table -->
+        <div>
+          <h3 style="margin-bottom: 1rem; color: var(--text-main);">Room &amp; Clinical Unit Breakdown</h3>
+          <table class="room-table">
+            <thead>
+              <tr>
+                <th>Room / Unit Type</th>
+                <th>Capacity / Count</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>A/C Single Rooms</strong></td>
+                <td>4 Rooms (4 Beds)</td>
+              </tr>
+              <tr>
+                <td><strong>Non-A/C Single Rooms</strong></td>
+                <td>8 Rooms (8 Beds)</td>
+              </tr>
+              <tr>
+                <td><strong>General Ward</strong></td>
+                <td>1 Ward (3 Beds)</td>
+              </tr>
+              <tr>
+                <td><strong>Major Operation Theatre (OT)</strong></td>
+                <td>1 Unit</td>
+              </tr>
+              <tr>
+                <td><strong>Minor Operation Theatre (OT)</strong></td>
+                <td>1 Unit</td>
+              </tr>
+              <tr>
+                <td><strong>Labour Room</strong></td>
+                <td>1 Unit</td>
+              </tr>
+              <tr>
+                <td><strong>Recovery Room</strong></td>
+                <td>1 Unit</td>
+              </tr>
+              <tr>
+                <td><strong>Doctor’s Consultation Rooms</strong></td>
+                <td>2 Rooms</td>
+              </tr>
+              <tr>
+                <td><strong>TPA Help Desk (Computer &amp; Internet)</strong></td>
+                <td>1 Desk</td>
+              </tr>
+              <tr>
+                <td><strong>Common Washrooms</strong></td>
+                <td>2 Units</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Other Facilities -->
+        <div>
+          <h3 style="margin-bottom: 1rem; color: var(--text-main);">Patient &amp; Attendant Amenities</h3>
+          <ul class="amenity-list">
+            <li>⚡ <strong>24-Hour Electricity Supply:</strong> Inverter with heavy-duty Generator backup for all segments.</li>
+            <li>💧 <strong>Pure Drinking Water:</strong> Aquaguard water purifiers installed on every floor.</li>
+            <li>📺 <strong>In-Room Entertainment:</strong> Every room &amp; waiting hall equipped with LED TV &amp; Tata Sky.</li>
+            <li>💊 <strong>In-House Medicine Store:</strong> Parijata Medicines &amp; Surgicals with day &amp; night service.</li>
+            <li>💺 <strong>Outdoor Patient Waiting Hall:</strong> Spacious, ventilated waiting lounge for OPD visitors.</li>
+            <li>🅿️ <strong>Dedicated Parking:</strong> Parking facility available for both two-wheelers and four-wheelers.</li>
+            <li>💻 <strong>Dedicated TPA Help Desk:</strong> Computer &amp; internet-enabled desk for cashless insurance processing.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY: 13 HOSPITAL CAMPUS VIEWS -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Campus Tour</span>
+        <h2>Hospital Infrastructure Gallery</h2>
+        <p>Views of Ashutosh Hospital's building, Operation Theatres, Labour Room, A/C Single Rooms, General Ward, Reception, and Pharmacy.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">Front View</span>
+            <img src="front-view.jpg" alt="Front View" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Front View</h4>
+            <p>Ashutosh Hospital Main Building — Engineering School Road, Berhampur</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">Side View</span>
+            <img src="side-view.jpg" alt="Side View" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Side View</h4>
+            <p>Multi-storey hospital campus in front of Axis Bank, Near De Paul School</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">Patient Waiting Lounge</span>
+            <img src="waiting-lounge.jpg" alt="Patient Waiting Lounge" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Patient Waiting Lounge</h4>
+            <p>Dedicated outdoor patient waiting lounge with TV &amp; specialist directory</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">Labour Room</span>
+            <img src="labour-room.jpg" alt="Labour Room" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Labour Room</h4>
+            <p>Equipped labour room with fetal/patient monitoring and oxygen support</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">Medicine Store</span>
+            <img src="medicine-store.jpg" alt="Medicine Store" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Medicine Store</h4>
+            <p>Parijata Medicines &amp; Surgicals — In-house day &amp; night pharmacy</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">Major Operation Theater</span>
+            <img src="major-ot.jpg" alt="Major Operation Theater" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Major Operation Theater</h4>
+            <p>Well-equipped sterile Major &amp; Minor Operation Theatres</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">OT Complex</span>
+            <img src="ot-complex.jpg" alt="OT Complex" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>OT Complex</h4>
+            <p>Sterile Operation Theatre complex corridor</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">OT Store 1</span>
+            <img src="ot-store-1.jpg" alt="OT Store 1" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>OT Store 1</h4>
+            <p>Dedicated sterile surgical equipment &amp; IV fluid storage</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">OT Store 2</span>
+            <img src="ot-store-2.jpg" alt="OT Store 2" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>OT Store 2</h4>
+            <p>Surgical instruments &amp; medical supplies inventory</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">Reception</span>
+            <img src="reception.jpg" alt="Reception" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Reception</h4>
+            <p>24×7 Front Desk &amp; TPA Help Desk with computer &amp; internet</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">General Ward</span>
+            <img src="general-ward.jpg" alt="General Ward" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>General Ward</h4>
+            <p>Clean 3-bed General Ward with attendant seating</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">A/C Single Room</span>
+            <img src="ac-single-room.jpg" alt="A/C Single Room" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>A/C Single Room</h4>
+            <p>4 Air-Conditioned Single Rooms with LED TV &amp; Tata Sky</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-thumb">
+            <span class="gallery-badge">Recovery Room</span>
+            <img src="recovery-room.jpg" alt="Recovery Room" onerror="this.style.display='none';" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Recovery Room</h4>
+            <p>Dedicated post-operative Recovery Room with continuous monitoring</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMPANELLED INSURANCE COMPANIES & TPAs (34 COMPANIES) -->
+  <section class="tpa-section" id="insurance">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Cashless &amp; Reimbursement Support</span>
+        <h2>Empanelled Insurance Companies &amp; TPAs</h2>
+        <p>Dedicated TPA Help Desk coordinated by <strong>Tanaya Kumar Panda (7381100410)</strong> for smooth claim assistance.</p>
+      </div>
+
+      <div class="tpa-grid">
+        <div class="tpa-pill">✅ Aditya Birla Health Insurance Company Limited</div>
+        <div class="tpa-pill">✅ Apollo Munich Health Insurance Company Limited</div>
+        <div class="tpa-pill">✅ Bajaj Allianz General Insurance Company Ltd.</div>
+        <div class="tpa-pill">✅ Bharti Axa General Insurance Company</div>
+        <div class="tpa-pill">✅ BSKY (Biju Swasthya Kalyan Yojana)</div>
+        <div class="tpa-pill">✅ Cholamandalam General Insurance Company</div>
+        <div class="tpa-pill">✅ Dedicated Healthcare Service (India) Private Ltd.</div>
+        <div class="tpa-pill">✅ Ericson Insurance TPA Pvt. Limited</div>
+        <div class="tpa-pill">✅ Family Health Plan Insurance TPA Limited</div>
+        <div class="tpa-pill">✅ Focus TPA</div>
+        <div class="tpa-pill">✅ Good Health Insurance TPA Limited</div>
+        <div class="tpa-pill">✅ HDFC Ergo General Insurance Limited</div>
+        <div class="tpa-pill">✅ Health India TPA</div>
+        <div class="tpa-pill">✅ Heritage Health TPA Pvt. Ltd.</div>
+        <div class="tpa-pill">✅ IFFCO-TOKIO General Insurance Company Limited</div>
+        <div class="tpa-pill">✅ ICICI Lombard</div>
+        <div class="tpa-pill">✅ Medi Assist</div>
+        <div class="tpa-pill">✅ Medical Second Opinion</div>
+        <div class="tpa-pill">✅ Medicare Health TPA</div>
+        <div class="tpa-pill">✅ Max Bupa Health Insurance Co. Ltd.</div>
+        <div class="tpa-pill">✅ MD India Health Insurance TPA</div>
+        <div class="tpa-pill">✅ Medsave Health Care TPA</div>
+        <div class="tpa-pill">✅ Manipal CIGNA TTK Health Insurance Company Limited</div>
+        <div class="tpa-pill">✅ Paramount Health Services &amp; Insurance TPA Pvt. Ltd.</div>
+        <div class="tpa-pill">✅ Raksha TPA</div>
+        <div class="tpa-pill">✅ Religare Health Insurance</div>
+        <div class="tpa-pill">✅ Rothshield Health Care TPA</div>
+        <div class="tpa-pill">✅ Safeway TPA</div>
+        <div class="tpa-pill">✅ SBI General Insurance</div>
+        <div class="tpa-pill">✅ TATA AIG General Insurance Company</div>
+        <div class="tpa-pill">✅ Universal Sompo General Insurance Company</div>
+        <div class="tpa-pill">✅ United Health Care Parekh Insurance TPA (Private) Limited</div>
+        <div class="tpa-pill">✅ Vipul Medcorp Insurance TPA Private Limited</div>
+        <div class="tpa-pill">✅ Vidal Health Insurance TPA</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATIENT FEEDBACK -->
+  <section id="feedback">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Patient Testimonials</span>
+        <h2>Patient Feedback &amp; Reviews</h2>
+        <p>What our patients and families say about their experience at Ashutosh Hospital.</p>
+      </div>
+
+      <div class="grid-3" id="reviewsGrid">
+        <div class="card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Very caring doctor and cooperative nursing staff. Dr. Jayanta Kumar Mishra explained everything clearly and made our maternity care smooth and stress-free."</p>
+          <div class="reviewer-name">— Sasmita Panda, Berhampur</div>
+        </div>
+
+        <div class="card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Clean A/C single rooms with TV and prompt assistance from the TPA desk. Having the day &amp; night medicine store right inside the hospital is a huge relief."</p>
+          <div class="reviewer-name">— Rajesh Kumar Dash, Ganjam</div>
+        </div>
+
+        <div class="card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Affordable, ethical treatment right in front of Axis Bank on Engineering School Road. Highly recommended hospital in Berhampur."</p>
+          <div class="reviewer-name">— Debashish Mohanty, Berhampur</div>
+        </div>
+      </div>
+
+      <div class="feedback-box">
+        <h3 style="margin-bottom: 1rem; color: var(--text-main);">Share Your Feedback</h3>
+        <form id="feedbackForm">
+          <div class="form-group">
+            <label for="reviewerName">Your Name *</label>
+            <input type="text" id="reviewerName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="reviewRating">Rating *</label>
+            <select id="reviewRating" required>
+              <option value="★★★★★">★★★★★ (5/5 - Excellent)</option>
+              <option value="★★★★☆">★★★★☆ (4/5 - Very Good)</option>
+              <option value="★★★☆☆">★★★☆☆ (3/5 - Good)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="reviewText">Your Experience *</label>
+            <textarea id="reviewText" rows="3" placeholder="Write your feedback about our doctor, staff, or facilities..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit Feedback</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT, REGISTRATION DETAILS & GOOGLE MAPS -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Visit &amp; Connect</span>
+        <h2>Contact, Registration &amp; Location</h2>
+        <p>Reach our OPD desk, TPA coordinator, or navigate directly via Google Maps.</p>
+      </div>
+
+      <div class="split-layout">
+        <div class="contact-card">
+          <h3>M/S Ashutosh Hospital</h3>
+
+          <div class="contact-detail">
+            <strong>Address</strong>
+            <p>Engineering School Road, In front of Axis Bank, Near De Paul School, Berhampur, Ganjam, Odisha – 760010</p>
+          </div>
+
+          <div class="contact-detail">
+            <strong>Hospital Phone &amp; WhatsApp</strong>
+            <p>
+              <a href="tel:+919437263040">+91 94372 63040</a> &nbsp;|&nbsp;
+              <a href="tel:+919861015151">+91 98610 15151</a>
+            </p>
+          </div>
+
+          <div class="contact-detail">
+            <strong>Email</strong>
+            <p><a href="mailto:ashutoshhospitalberhampur@gmail.com">ashutoshhospitalberhampur@gmail.com</a></p>
+          </div>
+
+          <div class="contact-detail">
+            <strong>OPD Consultation Timings</strong>
+            <p>Morning: 10:00 AM – 1:00 PM &nbsp;|&nbsp; Evening: 6:00 PM – 9:00 PM</p>
+          </div>
+
+          <div class="contact-detail">
+            <strong>Key Hospital Contacts</strong>
+            <p>
+              • <strong>Admission / Admin / PR:</strong> Dr. Jayanta Kumar Mishra (9437263040, 9861015151)<br>
+              • <strong>TPA Coordinator &amp; Billing:</strong> Tanaya Kumar Panda (<a href="tel:+917381100410">7381100410</a>)
+            </p>
+          </div>
+
+          <div class="contact-detail">
+            <strong>Official Registrations &amp; Compliance</strong>
+            <p style="font-size: 0.86rem; color: #E0F7FA;">
+              • <strong>Regd. No.:</strong> GAN/1001/2008 (Govt. of Odisha, Health &amp; FW Dept.)<br>
+              • <strong>ROHINI ID:</strong> 8900080179462<br>
+              • <strong>GST No.:</strong> 21AQHPP5005D1ZF &nbsp;|&nbsp; <strong>PAN:</strong> AQHPP5005D
+            </p>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.2rem;">
+            <a href="tel:+919437263040" class="btn-call">📞 Call 9437263040</a>
+            <a href="https://wa.me/919437263040?text=Hello%20Ashutosh%20Hospital%2C%20I%20need%20help%20with%20an%20appointment." target="_blank" rel="noopener" class="btn-wa">💬 WhatsApp Us</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="map-card">
+            <iframe
+              title="Ashutosh Hospital Google Map"
+              src="https://www.google.com/maps?q=Ashutosh+Hospital+Engineering+School+Road+Berhampur+Odisha&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-footer">
+              <span style="font-size: 0.86rem; font-weight: 700;">In front of Axis Bank, Near De Paul School</span>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ashutosh+Hospital+Engineering+School+Road+Berhampur+Odisha" target="_blank" rel="noopener" class="wa-nav-btn" style="background-color: var(--choco-main);">
+                📍 Open in Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/919437263040?text=Hello%20Ashutosh%20Hospital%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+    💬 WhatsApp
+  </a>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="brand">
+        <div class="logo-slot">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ashutosh Hospital Logo">
+            <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#8B1A1A" stroke-width="4"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#4FC3F7" stroke-width="1.5"/>
+            <rect x="57.5" y="22" width="5" height="76" rx="2.5" fill="#8B1A1A"/>
+            <circle cx="60" cy="20" r="5.5" fill="#8B1A1A"/>
+            <path d="M58 34 C42 24, 22 25, 16 33 C25 36, 36 37, 45 41 C34 40, 24 41, 20 46 C31 47, 44 46, 58 43 Z" fill="#8B1A1A"/>
+            <path d="M62 34 C78 24, 98 25, 104 33 C95 36, 84 37, 75 41 C86 40, 96 41, 100 46 C89 47, 76 46, 62 43 Z" fill="#8B1A1A"/>
+            <path d="M58 45 C42 47, 42 57, 60 59 C76 61, 76 70, 60 72 C46 74, 46 82, 60 84 C70 85, 70 91, 60 93" fill="none" stroke="#A52A2A" stroke-width="4" stroke-linecap="round"/>
+            <path d="M62 45 C78 47, 78 57, 60 59 C44 61, 44 70, 60 72 C74 74, 74 82, 60 84 C50 85, 50 91, 60 93" fill="none" stroke="#8B1A1A" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 style="color: #FFFFFF;">Ashutosh Hospital</h1>
+          <span style="color: var(--ice-bright);">ISO 9001:2015 &amp; NABH Entry Level Certified • Est. Feb 2008</span>
+        </div>
+      </div>
+
+      <div style="font-size: 0.88rem;">
+        Phone: <strong>9437263040 / 9861015151</strong> | TPA: <strong>7381100410</strong>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 M/S Ashutosh Hospital, Engineering School Road, Berhampur – 760010. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+
+    // Dark Mode Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const htmlEl = document.documentElement;
+
+    themeToggle.addEventListener('click', () => {
+      const isDark = htmlEl.getAttribute('data-theme') === 'dark';
+      htmlEl.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      themeToggle.textContent = isDark ? '🌙' : '☀️';
+    });
+
+    // Interactive Patient Feedback Form
+    const feedbackForm = document.getElementById('feedbackForm');
+    const reviewsGrid = document.getElementById('reviewsGrid');
+
+    feedbackForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('reviewerName').value.trim();
+      const rating = document.getElementById('reviewRating').value;
+      const text = document.getElementById('reviewText').value.trim();
+
+      const newCard = document.createElement('div');
+      newCard.className = 'card';
+      newCard.innerHTML = `
+        <div class="review-stars">${rating}</div>
+        <p>"${text}"</p>
+        <div class="reviewer-name">— ${name}</div>
+      `;
+      reviewsGrid.prepend(newCard);
+      feedbackForm.reset();
+    });
+  </script>
+</body>
+</html>
